@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder mark: two quotation marks on an oxblood disc. Replace with the final identity. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#7A3E2B"
+        android:pathData="M24,2A22,22 0,1 1,24 46A22,22 0,1 1,24 2Z" />
+    <path
+        android:fillColor="#F7F3EA"
+        android:pathData="M13,31c0,-6 3,-10.5 8,-12.5l1,2c-3,1.5 -4.5,3.5 -4.8,6.5H21v8h-8zM26,31c0,-6 3,-10.5 8,-12.5l1,2c-3,1.5 -4.5,3.5 -4.8,6.5H34v8h-8z" />
+</vector>

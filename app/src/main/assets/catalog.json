@@ -1,0 +1,326 @@
+{
+  "catalog_version": 1,
+  "editorial_review": "DRAFT seed catalog for development. Every item must be checked word-for-word against the cited edition, and its rights decision confirmed, before public release.",
+  "themes": [
+    { "id": "identity", "name": "Identity", "description": "Who we are, who we pretend to be, and how a self is made." },
+    { "id": "absurdity", "name": "Absurdity", "description": "Meaning, its absence, and living with the gap between them." },
+    { "id": "love", "name": "Love", "description": "Affection, longing, and loss between people." },
+    { "id": "loneliness", "name": "Loneliness", "description": "Solitude chosen and solitude endured." },
+    { "id": "hope", "name": "Hope", "description": "Expectation, endurance, and the will to go on." },
+    { "id": "power", "name": "Power", "description": "Control, ambition, and what remains of them." },
+    { "id": "nature", "name": "Nature", "description": "The living world and our place in it." },
+    { "id": "freedom", "name": "Freedom", "description": "Independence, choice, and the limits placed on them." },
+    { "id": "time", "name": "Time", "description": "Its passing, its use, and what it does to us." },
+    { "id": "beauty", "name": "Beauty", "description": "What moves us to attention and delight." },
+    { "id": "mortality", "name": "Mortality", "description": "Death, finitude, and how they shape a life." },
+    { "id": "society", "name": "Society", "description": "Custom, class, and life among other people." },
+    { "id": "art", "name": "Art", "description": "Making things, and what art is for." },
+    { "id": "choice", "name": "Choice", "description": "Decisions, paths taken, and paths not taken." }
+  ],
+  "moods": [
+    { "id": "reflective", "name": "Reflective", "description": "Quiet, thoughtful lines to sit with." },
+    { "id": "defiant", "name": "Defiant", "description": "Lines that push back." },
+    { "id": "tender", "name": "Tender", "description": "Gentle and warm." },
+    { "id": "melancholy", "name": "Melancholy", "description": "Sorrowful, wistful, or dark." },
+    { "id": "uplifting", "name": "Uplifting", "description": "Lines that lift the spirit." },
+    { "id": "wry", "name": "Wry", "description": "Dry wit and irony." }
+  ],
+  "authors": [
+    { "id": "shakespeare", "display_name": "William Shakespeare", "sort_name": "Shakespeare, William", "bio": "English playwright and poet, author of some 39 plays and 154 sonnets.", "birth_year": 1564, "death_year": 1616 },
+    { "id": "dickinson", "display_name": "Emily Dickinson", "sort_name": "Dickinson, Emily", "bio": "American poet. Fewer than a dozen of her nearly 1,800 poems were published in her lifetime.", "birth_year": 1830, "death_year": 1886 },
+    { "id": "austen", "display_name": "Jane Austen", "sort_name": "Austen, Jane", "bio": "English novelist known for her ironic portraits of the English landed gentry.", "birth_year": 1775, "death_year": 1817 },
+    { "id": "dickens", "display_name": "Charles Dickens", "sort_name": "Dickens, Charles", "bio": "English novelist and social critic, much of whose work first appeared in serial form.", "birth_year": 1812, "death_year": 1870 },
+    { "id": "thoreau", "display_name": "Henry David Thoreau", "sort_name": "Thoreau, Henry David", "bio": "American essayist and naturalist who lived for two years in a cabin by Walden Pond.", "birth_year": 1817, "death_year": 1862 },
+    { "id": "whitman", "display_name": "Walt Whitman", "sort_name": "Whitman, Walt", "bio": "American poet who revised and expanded Leaves of Grass throughout his life.", "birth_year": 1819, "death_year": 1892 },
+    { "id": "keats", "display_name": "John Keats", "sort_name": "Keats, John", "bio": "English Romantic poet who died of tuberculosis at twenty-five.", "birth_year": 1795, "death_year": 1821 },
+    { "id": "wordsworth", "display_name": "William Wordsworth", "sort_name": "Wordsworth, William", "bio": "English Romantic poet and Poet Laureate from 1843.", "birth_year": 1770, "death_year": 1850 },
+    { "id": "blake", "display_name": "William Blake", "sort_name": "Blake, William", "bio": "English poet, painter, and printmaker.", "birth_year": 1757, "death_year": 1827 },
+    { "id": "emerson", "display_name": "Ralph Waldo Emerson", "sort_name": "Emerson, Ralph Waldo", "bio": "American essayist, lecturer, and leading figure of Transcendentalism.", "birth_year": 1803, "death_year": 1882 },
+    { "id": "dostoevsky", "display_name": "Fyodor Dostoevsky", "sort_name": "Dostoevsky, Fyodor", "bio": "Russian novelist whose fiction explores psychology, faith, and freedom.", "birth_year": 1821, "death_year": 1881 },
+    { "id": "nietzsche", "display_name": "Friedrich Nietzsche", "sort_name": "Nietzsche, Friedrich", "bio": "German philosopher and cultural critic.", "birth_year": 1844, "death_year": 1900 },
+    { "id": "seneca", "display_name": "Seneca", "sort_name": "Seneca, Lucius Annaeus", "bio": "Roman Stoic philosopher, dramatist, and statesman.", "death_year": 65, "author_notes": "Lucius Annaeus Seneca, also called Seneca the Younger. His birth year is uncertain (around 4 BCE)." },
+    { "id": "pb-shelley", "display_name": "Percy Bysshe Shelley", "sort_name": "Shelley, Percy Bysshe", "bio": "English Romantic poet.", "birth_year": 1792, "death_year": 1822, "author_notes": "Not to be confused with Mary Shelley, author of Frankenstein." },
+    { "id": "m-shelley", "display_name": "Mary Shelley", "sort_name": "Shelley, Mary", "bio": "English novelist, author of Frankenstein.", "birth_year": 1797, "death_year": 1851, "author_notes": "Not to be confused with Percy Bysshe Shelley, the poet." },
+    { "id": "frost", "display_name": "Robert Frost", "sort_name": "Frost, Robert", "bio": "American poet of rural New England life.", "birth_year": 1874, "death_year": 1963 },
+    { "id": "c-bronte", "display_name": "Charlotte Brontë", "sort_name": "Brontë, Charlotte", "bio": "English novelist, eldest of the three Brontë sisters who survived to adulthood.", "birth_year": 1816, "death_year": 1855 },
+    { "id": "eliot", "display_name": "George Eliot", "sort_name": "Eliot, George", "bio": "English novelist and the pen name of Mary Ann Evans.", "birth_year": 1819, "death_year": 1880 },
+    { "id": "wilde", "display_name": "Oscar Wilde", "sort_name": "Wilde, Oscar", "bio": "Irish playwright, novelist, and wit.", "birth_year": 1854, "death_year": 1900 },
+    { "id": "tennyson", "display_name": "Alfred, Lord Tennyson", "sort_name": "Tennyson, Alfred", "bio": "English poet and Poet Laureate for much of Queen Victoria's reign.", "birth_year": 1809, "death_year": 1892 },
+    { "id": "melville", "display_name": "Herman Melville", "sort_name": "Melville, Herman", "bio": "American novelist and poet.", "birth_year": 1819, "death_year": 1891 },
+    { "id": "gandhi", "display_name": "Mahatma Gandhi", "sort_name": "Gandhi, Mohandas Karamchand", "bio": "Indian lawyer and leader of nonviolent resistance against British rule.", "birth_year": 1869, "death_year": 1948 }
+  ],
+  "works": [
+    { "id": "hamlet", "title": "Hamlet", "author_id": "shakespeare", "citation_details": "First printed 1603. Text follows modern editions based on the 1604 Quarto and the 1623 First Folio.", "rights_status": "public_domain", "license_reference": "Author died 1616. Public domain worldwide." },
+    { "id": "as-you-like-it", "title": "As You Like It", "author_id": "shakespeare", "publication_year": 1623, "edition": "First Folio", "rights_status": "public_domain", "license_reference": "Author died 1616. Public domain worldwide." },
+    { "id": "dickinson-poems-1890", "title": "Poems by Emily Dickinson", "author_id": "dickinson", "publication_year": 1890, "edition": "First series, ed. Mabel Loomis Todd and T. W. Higginson", "publisher": "Roberts Brothers", "rights_status": "public_domain", "license_reference": "Published 1890; author died 1886. Public domain." },
+    { "id": "dickinson-poems-1891", "title": "Poems by Emily Dickinson, Second Series", "author_id": "dickinson", "publication_year": 1891, "edition": "Ed. T. W. Higginson and Mabel Loomis Todd", "publisher": "Roberts Brothers", "rights_status": "public_domain", "license_reference": "Published 1891; author died 1886. Public domain." },
+    { "id": "pride-and-prejudice", "title": "Pride and Prejudice", "author_id": "austen", "publication_year": 1813, "rights_status": "public_domain", "license_reference": "Published 1813; author died 1817. Public domain." },
+    { "id": "tale-of-two-cities", "title": "A Tale of Two Cities", "author_id": "dickens", "publication_year": 1859, "rights_status": "public_domain", "license_reference": "Published 1859; author died 1870. Public domain." },
+    { "id": "walden", "title": "Walden; or, Life in the Woods", "author_id": "thoreau", "publication_year": 1854, "rights_status": "public_domain", "license_reference": "Published 1854; author died 1862. Public domain." },
+    { "id": "leaves-of-grass", "title": "Leaves of Grass", "author_id": "whitman", "publication_year": 1892, "edition": "1891–92 (\"deathbed\") edition", "rights_status": "public_domain", "license_reference": "Published 1892; author died 1892. Public domain." },
+    { "id": "endymion", "title": "Endymion: A Poetic Romance", "author_id": "keats", "publication_year": 1818, "rights_status": "public_domain", "license_reference": "Published 1818; author died 1821. Public domain." },
+    { "id": "keats-1820", "title": "Lamia, Isabella, The Eve of St. Agnes, and Other Poems", "author_id": "keats", "publication_year": 1820, "rights_status": "public_domain", "license_reference": "Published 1820; author died 1821. Public domain." },
+    { "id": "poems-two-volumes", "title": "Poems, in Two Volumes", "author_id": "wordsworth", "publication_year": 1807, "rights_status": "public_domain", "license_reference": "Published 1807; author died 1850. Public domain." },
+    { "id": "auguries", "title": "Auguries of Innocence", "author_id": "blake", "publication_year": 1863, "citation_details": "Written around 1803; first published 1863.", "rights_status": "public_domain", "license_reference": "Author died 1827. Public domain." },
+    { "id": "essays-first-series", "title": "Essays: First Series", "author_id": "emerson", "publication_year": 1841, "rights_status": "public_domain", "license_reference": "Published 1841; author died 1882. Public domain." },
+    { "id": "notes-underground", "title": "Notes from Underground", "author_id": "dostoevsky", "publication_year": 1918, "edition": "English translation in White Nights and Other Stories (1918). Russian original 1864.", "translator": "Constance Garnett", "rights_status": "public_domain", "license_reference": "Russian original 1864, author died 1881. Garnett translation 1918, translator died 1946. Public domain." },
+    { "id": "zarathustra", "title": "Thus Spake Zarathustra", "author_id": "nietzsche", "publication_year": 1909, "edition": "English translation, ed. Oscar Levy. German original 1883–85.", "translator": "Thomas Common", "rights_status": "public_domain", "license_reference": "Author died 1900; translator died 1919. Public domain." },
+    { "id": "moral-letters", "title": "Moral Letters to Lucilius", "author_id": "seneca", "publication_year": 1917, "edition": "Loeb Classical Library, vol. 1", "translator": "Richard M. Gummere", "rights_status": "public_domain", "license_reference": "Latin original c. 65 CE. Translation published 1917; translator died 1920. Public domain." },
+    { "id": "ozymandias", "title": "Ozymandias", "author_id": "pb-shelley", "publication_year": 1818, "citation_details": "First published in The Examiner, 11 January 1818, under the pen name \"Glirastes\".", "rights_status": "public_domain", "license_reference": "Published 1818; author died 1822. Public domain." },
+    { "id": "frankenstein", "title": "Frankenstein; or, The Modern Prometheus", "author_id": "m-shelley", "publication_year": 1831, "edition": "Revised edition (first published 1818)", "rights_status": "public_domain", "license_reference": "Published 1818 and 1831; author died 1851. Public domain." },
+    { "id": "mountain-interval", "title": "Mountain Interval", "author_id": "frost", "publication_year": 1916, "publisher": "Henry Holt and Company", "rights_status": "public_domain_us", "license_reference": "Published 1916 in the US: public domain in the United States. The author died in 1963, so the work may still be protected in countries with life-plus-70 terms." },
+    { "id": "jane-eyre", "title": "Jane Eyre", "author_id": "c-bronte", "publication_year": 1847, "rights_status": "public_domain", "license_reference": "Published 1847; author died 1855. Public domain." },
+    { "id": "middlemarch", "title": "Middlemarch", "author_id": "eliot", "publication_year": 1872, "citation_details": "Published in eight parts, 1871–72.", "rights_status": "public_domain", "license_reference": "Published 1871–72; author died 1880. Public domain." },
+    { "id": "lady-windermere", "title": "Lady Windermere's Fan", "author_id": "wilde", "publication_year": 1893, "citation_details": "First performed 1892; published 1893.", "rights_status": "public_domain", "license_reference": "Published 1893; author died 1900. Public domain." },
+    { "id": "dorian-gray", "title": "The Picture of Dorian Gray", "author_id": "wilde", "publication_year": 1891, "edition": "Book edition with the Preface (a shorter version appeared in 1890)", "rights_status": "public_domain", "license_reference": "Published 1891; author died 1900. Public domain." },
+    { "id": "tennyson-poems-1842", "title": "Poems", "author_id": "tennyson", "publication_year": 1842, "edition": "Two volumes", "rights_status": "public_domain", "license_reference": "Published 1842; author died 1892. Public domain." },
+    { "id": "in-memoriam", "title": "In Memoriam A. H. H.", "author_id": "tennyson", "publication_year": 1850, "rights_status": "public_domain", "license_reference": "Published 1850; author died 1892. Public domain." },
+    { "id": "moby-dick", "title": "Moby-Dick; or, The Whale", "author_id": "melville", "publication_year": 1851, "rights_status": "public_domain", "license_reference": "Published 1851; author died 1891. Public domain." }
+  ],
+  "quotes": [
+    {
+      "id": "hamlet-to-be", "text": "To be, or not to be, that is the question:", "content_type": "poetry_excerpt",
+      "author_id": "shakespeare", "work_id": "hamlet", "language": "en", "excerpt_context": "Opening line of Hamlet's soliloquy; the verse continues.",
+      "themes": ["mortality", "identity", "choice"], "mood_tags": ["reflective", "melancholy"], "intensity": 3,
+      "attribution_status": "verified", "source_citation": "William Shakespeare, Hamlet, Act 3, Scene 1.",
+      "rights_status": "public_domain", "license_reference": "Author died 1616. Public domain worldwide."
+    },
+    {
+      "id": "hamlet-thinking", "text": "There is nothing either good or bad, but thinking makes it so.", "content_type": "prose_quote",
+      "author_id": "shakespeare", "work_id": "hamlet", "language": "en", "excerpt_context": "Hamlet, speaking to Rosencrantz and Guildenstern.",
+      "themes": ["absurdity", "identity"], "mood_tags": ["wry", "reflective"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "William Shakespeare, Hamlet, Act 2, Scene 2.",
+      "rights_status": "public_domain", "license_reference": "Author died 1616. Public domain worldwide."
+    },
+    {
+      "id": "ayli-stage", "text": "All the world's a stage,\nAnd all the men and women merely players;", "content_type": "poetry_excerpt",
+      "author_id": "shakespeare", "work_id": "as-you-like-it", "language": "en", "excerpt_context": "Spoken by Jaques; the speech continues with the \"seven ages\" of a life.",
+      "themes": ["identity", "society", "time"], "mood_tags": ["reflective", "wry"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "William Shakespeare, As You Like It, Act 2, Scene 7.",
+      "rights_status": "public_domain", "license_reference": "Author died 1616. Public domain worldwide."
+    },
+    {
+      "id": "dickinson-hope", "text": "Hope is the thing with feathers\nThat perches in the soul,\nAnd sings the tune without the words,\nAnd never stops at all,", "content_type": "poetry_excerpt",
+      "author_id": "dickinson", "work_id": "dickinson-poems-1891", "language": "en", "poem_title": "Hope", "excerpt_context": "First stanza.",
+      "themes": ["hope"], "mood_tags": ["uplifting", "tender"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Emily Dickinson, \"Hope\", in Poems by Emily Dickinson, Second Series (Boston: Roberts Brothers, 1891).",
+      "rights_status": "public_domain", "license_reference": "Published 1891; author died 1886. Public domain.",
+      "editorial_note": "This text follows the 1891 edition, whose editors regularized Dickinson's dashes and capitals. Editions based on her manuscripts read differently, and some of them are still under copyright."
+    },
+    {
+      "id": "dickinson-death", "text": "Because I could not stop for Death,\nHe kindly stopped for me;\nThe carriage held but just ourselves\nAnd Immortality.", "content_type": "poetry_excerpt",
+      "author_id": "dickinson", "work_id": "dickinson-poems-1890", "language": "en", "poem_title": "The Chariot", "excerpt_context": "First stanza. The poem is better known by its first line.",
+      "themes": ["mortality", "time"], "mood_tags": ["melancholy", "reflective"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "Emily Dickinson, \"The Chariot\", in Poems by Emily Dickinson (Boston: Roberts Brothers, 1890).",
+      "rights_status": "public_domain", "license_reference": "Published 1890; author died 1886. Public domain.",
+      "editorial_note": "The 1890 editors gave the poem its title and regularized its punctuation."
+    },
+    {
+      "id": "austen-truth", "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.", "content_type": "prose_quote",
+      "author_id": "austen", "work_id": "pride-and-prejudice", "language": "en", "excerpt_context": "Opening sentence of the novel.",
+      "themes": ["love", "society"], "mood_tags": ["wry"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Jane Austen, Pride and Prejudice (1813), Volume 1, Chapter 1.",
+      "source_url": "https://www.gutenberg.org/ebooks/1342",
+      "rights_status": "public_domain", "license_reference": "Published 1813; author died 1817. Public domain."
+    },
+    {
+      "id": "dickens-best", "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness,", "content_type": "prose_quote",
+      "author_id": "dickens", "work_id": "tale-of-two-cities", "language": "en", "excerpt_context": "Opening of the novel; the sentence continues at length.",
+      "themes": ["time", "society"], "mood_tags": ["reflective"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Charles Dickens, A Tale of Two Cities (1859), Book the First, Chapter 1.",
+      "source_url": "https://www.gutenberg.org/ebooks/98",
+      "rights_status": "public_domain", "license_reference": "Published 1859; author died 1870. Public domain."
+    },
+    {
+      "id": "thoreau-deliberately", "text": "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.", "content_type": "prose_quote",
+      "author_id": "thoreau", "work_id": "walden", "language": "en", "excerpt_context": "From the chapter \"Where I Lived, and What I Lived For\".",
+      "themes": ["nature", "freedom", "mortality"], "mood_tags": ["reflective", "defiant"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "Henry David Thoreau, Walden (1854), \"Where I Lived, and What I Lived For\".",
+      "source_url": "https://www.gutenberg.org/ebooks/205",
+      "rights_status": "public_domain", "license_reference": "Published 1854; author died 1862. Public domain."
+    },
+    {
+      "id": "thoreau-desperation", "text": "The mass of men lead lives of quiet desperation.", "content_type": "prose_quote",
+      "author_id": "thoreau", "work_id": "walden", "language": "en", "excerpt_context": "From the chapter \"Economy\".",
+      "themes": ["society", "loneliness"], "mood_tags": ["melancholy"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "Henry David Thoreau, Walden (1854), \"Economy\".",
+      "source_url": "https://www.gutenberg.org/ebooks/205",
+      "rights_status": "public_domain", "license_reference": "Published 1854; author died 1862. Public domain."
+    },
+    {
+      "id": "whitman-multitudes", "text": "Do I contradict myself?\nVery well then I contradict myself,\n(I am large, I contain multitudes.)", "content_type": "poetry_excerpt",
+      "author_id": "whitman", "work_id": "leaves-of-grass", "language": "en", "poem_title": "Song of Myself", "excerpt_context": "Section 51.",
+      "themes": ["identity"], "mood_tags": ["defiant", "wry"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Walt Whitman, \"Song of Myself\", section 51, in Leaves of Grass (1891–92 edition).",
+      "rights_status": "public_domain", "license_reference": "Published 1892; author died 1892. Public domain."
+    },
+    {
+      "id": "keats-joy", "text": "A thing of beauty is a joy for ever:", "content_type": "poetry_excerpt",
+      "author_id": "keats", "work_id": "endymion", "language": "en", "excerpt_context": "Book I, line 1.",
+      "themes": ["beauty"], "mood_tags": ["uplifting"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "John Keats, Endymion (1818), Book I, line 1.",
+      "rights_status": "public_domain", "license_reference": "Published 1818; author died 1821. Public domain."
+    },
+    {
+      "id": "keats-urn", "text": "‘Beauty is truth, truth beauty,’—that is all\nYe know on earth, and all ye need to know.", "content_type": "poetry_excerpt",
+      "author_id": "keats", "work_id": "keats-1820", "language": "en", "poem_title": "Ode on a Grecian Urn", "excerpt_context": "Closing lines of the poem.",
+      "themes": ["beauty", "art"], "mood_tags": ["reflective"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "John Keats, \"Ode on a Grecian Urn\", in Lamia, Isabella, The Eve of St. Agnes, and Other Poems (1820).",
+      "rights_status": "public_domain", "license_reference": "Published 1820; author died 1821. Public domain.",
+      "editorial_note": "Early printings punctuate these lines differently, and readers still debate who speaks them: the urn, the poet, or both."
+    },
+    {
+      "id": "wordsworth-cloud", "text": "I wandered lonely as a cloud\nThat floats on high o'er vales and hills,", "content_type": "poetry_excerpt",
+      "author_id": "wordsworth", "work_id": "poems-two-volumes", "language": "en", "poem_title": "I wandered lonely as a cloud", "excerpt_context": "Opening lines.",
+      "themes": ["nature", "loneliness"], "mood_tags": ["tender", "reflective"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "William Wordsworth, \"I wandered lonely as a cloud\", in Poems, in Two Volumes (1807).",
+      "rights_status": "public_domain", "license_reference": "Published 1807; author died 1850. Public domain.",
+      "editorial_note": "Wordsworth revised the poem for a later collection in 1815. The opening lines are the same in both versions."
+    },
+    {
+      "id": "blake-grain", "text": "To see a World in a Grain of Sand\nAnd a Heaven in a Wild Flower,\nHold Infinity in the palm of your hand\nAnd Eternity in an hour.", "content_type": "poetry_excerpt",
+      "author_id": "blake", "work_id": "auguries", "language": "en", "poem_title": "Auguries of Innocence", "excerpt_context": "Opening quatrain.",
+      "themes": ["nature", "time", "beauty"], "mood_tags": ["reflective", "uplifting"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "William Blake, \"Auguries of Innocence\" (written c. 1803; first published 1863), lines 1–4.",
+      "rights_status": "public_domain", "license_reference": "Author died 1827. Public domain."
+    },
+    {
+      "id": "emerson-consistency", "text": "A foolish consistency is the hobgoblin of little minds,", "content_type": "prose_quote",
+      "author_id": "emerson", "work_id": "essays-first-series", "language": "en", "excerpt_context": "From the essay \"Self-Reliance\"; the sentence continues. Often misquoted without the word \"foolish\".",
+      "themes": ["identity", "freedom"], "mood_tags": ["defiant", "wry"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Ralph Waldo Emerson, \"Self-Reliance\", in Essays: First Series (1841).",
+      "rights_status": "public_domain", "license_reference": "Published 1841; author died 1882. Public domain."
+    },
+    {
+      "id": "emerson-trust", "text": "Trust thyself: every heart vibrates to that iron string.", "content_type": "prose_quote",
+      "author_id": "emerson", "work_id": "essays-first-series", "language": "en", "excerpt_context": "From the essay \"Self-Reliance\".",
+      "themes": ["identity", "hope"], "mood_tags": ["defiant", "uplifting"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Ralph Waldo Emerson, \"Self-Reliance\", in Essays: First Series (1841).",
+      "rights_status": "public_domain", "license_reference": "Published 1841; author died 1882. Public domain."
+    },
+    {
+      "id": "dostoevsky-sick", "text": "I am a sick man.... I am a spiteful man.", "content_type": "prose_quote",
+      "author_id": "dostoevsky", "work_id": "notes-underground", "language": "en", "translator": "Constance Garnett", "excerpt_context": "Opening lines of Part I.",
+      "themes": ["absurdity", "identity", "loneliness"], "mood_tags": ["melancholy", "defiant"], "intensity": 3,
+      "attribution_status": "verified", "source_citation": "Fyodor Dostoevsky, Notes from Underground, Part I, Chapter 1, trans. Constance Garnett (1918).",
+      "rights_status": "public_domain", "license_reference": "Russian original 1864, author died 1881. Garnett translation 1918, translator died 1946. Public domain."
+    },
+    {
+      "id": "nietzsche-chaos", "text": "I tell you: one must still have chaos in one, to give birth to a dancing star.", "content_type": "prose_quote",
+      "author_id": "nietzsche", "work_id": "zarathustra", "language": "en", "translator": "Thomas Common", "excerpt_context": "Zarathustra's Prologue, section 5.",
+      "themes": ["identity", "absurdity"], "mood_tags": ["defiant"], "intensity": 2,
+      "attribution_status": "attributed_unverified", "source_citation": "Friedrich Nietzsche, Thus Spake Zarathustra, Prologue, §5, trans. Thomas Common (1909).",
+      "rights_status": "public_domain", "license_reference": "Author died 1900; translator died 1919. Public domain.",
+      "editorial_note": "English translations word this line differently. This wording still needs checking against the 1909 Common text."
+    },
+    {
+      "id": "seneca-time", "text": "Nothing, Lucilius, is ours, except time.", "content_type": "prose_quote",
+      "author_id": "seneca", "work_id": "moral-letters", "language": "en", "translator": "Richard M. Gummere", "excerpt_context": "Letter 1, \"On Saving Time\".",
+      "themes": ["time"], "mood_tags": ["reflective"], "intensity": 1,
+      "attribution_status": "attributed_unverified", "source_citation": "Seneca, Moral Letters to Lucilius, Letter 1, trans. Richard M. Gummere (Loeb Classical Library, 1917).",
+      "rights_status": "public_domain", "license_reference": "Translation published 1917; translator died 1920. Public domain.",
+      "editorial_note": "Pending a word-for-word check against the 1917 Loeb printing."
+    },
+    {
+      "id": "shelley-ozymandias", "text": "My name is Ozymandias, king of kings:\nLook on my works, ye Mighty, and despair!", "content_type": "poetry_excerpt",
+      "author_id": "pb-shelley", "work_id": "ozymandias", "language": "en", "poem_title": "Ozymandias", "excerpt_context": "The inscription quoted within the poem, lines 10–11.",
+      "themes": ["power", "time", "mortality"], "mood_tags": ["wry", "melancholy"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "Percy Bysshe Shelley, \"Ozymandias\", The Examiner, 11 January 1818, lines 10–11.",
+      "rights_status": "public_domain", "license_reference": "Published 1818; author died 1822. Public domain.",
+      "editorial_note": "In the poem these words are carved on a ruined statue in the desert. The irony belongs to the poem, not to the king who \"speaks\" them."
+    },
+    {
+      "id": "mshelley-fearless", "text": "Beware; for I am fearless, and therefore powerful.", "content_type": "prose_quote",
+      "author_id": "m-shelley", "work_id": "frankenstein", "language": "en", "excerpt_context": "Spoken by the creature to Victor Frankenstein.",
+      "themes": ["power"], "mood_tags": ["defiant"], "intensity": 3,
+      "attribution_status": "verified", "source_citation": "Mary Shelley, Frankenstein (1831 edition), Chapter 20.",
+      "rights_status": "public_domain", "license_reference": "Published 1818 and 1831; author died 1851. Public domain."
+    },
+    {
+      "id": "frost-road", "text": "Two roads diverged in a wood, and I—\nI took the one less traveled by,\nAnd that has made all the difference.", "content_type": "poetry_excerpt",
+      "author_id": "frost", "work_id": "mountain-interval", "language": "en", "poem_title": "The Road Not Taken", "excerpt_context": "Closing lines of the poem.",
+      "themes": ["choice", "time"], "mood_tags": ["reflective"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Robert Frost, \"The Road Not Taken\", in Mountain Interval (New York: Henry Holt, 1916).",
+      "rights_status": "public_domain_us", "license_reference": "Published 1916 in the US: public domain in the United States. The author died in 1963, so the poem may still be protected in countries with life-plus-70 terms.",
+      "editorial_note": "Often read as praise for nonconformity. Earlier in the poem, though, the speaker says both paths were worn \"really about the same\"."
+    },
+    {
+      "id": "bronte-bird", "text": "I am no bird; and no net ensnares me: I am a free human being with an independent will, which I now exert to leave you.", "content_type": "prose_quote",
+      "author_id": "c-bronte", "work_id": "jane-eyre", "language": "en", "excerpt_context": "Jane, speaking to Mr. Rochester.",
+      "themes": ["freedom", "identity", "love"], "mood_tags": ["defiant"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "Charlotte Brontë, Jane Eyre (1847), Chapter 23.",
+      "source_url": "https://www.gutenberg.org/ebooks/1260",
+      "rights_status": "public_domain", "license_reference": "Published 1847; author died 1855. Public domain."
+    },
+    {
+      "id": "eliot-unhistoric", "text": "for the growing good of the world is partly dependent on unhistoric acts; and that things are not so ill with you and me as they might have been, is half owing to the number who lived faithfully a hidden life, and rest in unvisited tombs.", "content_type": "prose_quote",
+      "author_id": "eliot", "work_id": "middlemarch", "language": "en", "excerpt_context": "Closing paragraph of the Finale. The excerpt begins mid-sentence.",
+      "themes": ["hope", "society", "mortality"], "mood_tags": ["tender", "reflective"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "George Eliot, Middlemarch (1871–72), Finale.",
+      "source_url": "https://www.gutenberg.org/ebooks/145",
+      "rights_status": "public_domain", "license_reference": "Published 1871–72; author died 1880. Public domain."
+    },
+    {
+      "id": "wilde-gutter", "text": "No, we are all in the gutter, but some of us are looking at the stars.", "content_type": "prose_quote",
+      "author_id": "wilde", "work_id": "lady-windermere", "language": "en", "excerpt_context": "Spoken by Lord Darlington.",
+      "themes": ["hope", "society"], "mood_tags": ["wry", "uplifting"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Oscar Wilde, Lady Windermere's Fan (1893), Act 3.",
+      "rights_status": "public_domain", "license_reference": "Published 1893; author died 1900. Public domain."
+    },
+    {
+      "id": "wilde-useless", "text": "All art is quite useless.", "content_type": "prose_quote",
+      "author_id": "wilde", "work_id": "dorian-gray", "language": "en", "excerpt_context": "Final line of the Preface.",
+      "themes": ["art"], "mood_tags": ["wry"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Oscar Wilde, The Picture of Dorian Gray (1891), Preface.",
+      "source_url": "https://www.gutenberg.org/ebooks/174",
+      "rights_status": "public_domain", "license_reference": "Published 1891; author died 1900. Public domain."
+    },
+    {
+      "id": "tennyson-strive", "text": "To strive, to seek, to find, and not to yield.", "content_type": "poetry_excerpt",
+      "author_id": "tennyson", "work_id": "tennyson-poems-1842", "language": "en", "poem_title": "Ulysses", "excerpt_context": "Final line of the poem.",
+      "themes": ["hope", "mortality"], "mood_tags": ["defiant", "uplifting"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Alfred Tennyson, \"Ulysses\", in Poems (1842), final line.",
+      "rights_status": "public_domain", "license_reference": "Published 1842; author died 1892. Public domain."
+    },
+    {
+      "id": "tennyson-loved", "text": "’Tis better to have loved and lost\nThan never to have loved at all.", "content_type": "poetry_excerpt",
+      "author_id": "tennyson", "work_id": "in-memoriam", "language": "en", "poem_title": "In Memoriam A. H. H.", "excerpt_context": "Canto 27, closing lines.",
+      "themes": ["love", "loneliness"], "mood_tags": ["tender", "melancholy"], "intensity": 2,
+      "attribution_status": "verified", "source_citation": "Alfred Tennyson, In Memoriam A. H. H. (1850), Canto 27.",
+      "rights_status": "public_domain", "license_reference": "Published 1850; author died 1892. Public domain."
+    },
+    {
+      "id": "melville-ishmael", "text": "Call me Ishmael.", "content_type": "prose_quote",
+      "author_id": "melville", "work_id": "moby-dick", "language": "en", "excerpt_context": "Opening sentence of Chapter 1, \"Loomings\".",
+      "themes": ["identity"], "mood_tags": ["wry"], "intensity": 1,
+      "attribution_status": "verified", "source_citation": "Herman Melville, Moby-Dick (1851), Chapter 1.",
+      "source_url": "https://www.gutenberg.org/ebooks/2701",
+      "rights_status": "public_domain", "license_reference": "Published 1851; author died 1891. Public domain."
+    },
+    {
+      "id": "gandhi-change", "text": "Be the change you wish to see in the world.", "content_type": "prose_quote",
+      "author_id": "gandhi", "language": "en",
+      "themes": ["hope", "identity"], "mood_tags": ["uplifting"], "intensity": 1,
+      "attribution_status": "disputed", "source_citation": "No primary source has been identified for this wording.",
+      "rights_status": "public_domain", "license_reference": "Short phrase of unknown origin; no rights holder identified.",
+      "editorial_note": "No record shows Gandhi writing or saying this sentence. His published writing contains a related idea about changing ourselves, in different words. We show the line only so the attribution can be checked; it is hidden from the feed unless you turn on disputed quotes."
+    }
+  ],
+  "collections": [
+    {
+      "id": "first-lines", "title": "First lines", "curator": "Marginalia editors (draft)",
+      "description": "Openings that set a whole book in motion.",
+      "quote_ids": ["melville-ishmael", "austen-truth", "dickens-best", "dostoevsky-sick"]
+    },
+    {
+      "id": "solitude-woods", "title": "Solitude and the woods", "curator": "Marginalia editors (draft)",
+      "description": "Going alone into the world, and what it gives back.",
+      "quote_ids": ["thoreau-deliberately", "wordsworth-cloud", "blake-grain", "thoreau-desperation"]
+    },
+    {
+      "id": "beginning-again", "title": "On beginning again", "curator": "Marginalia editors (draft)",
+      "description": "Lines for a fresh start, a hard choice, or a second wind.",
+      "quote_ids": ["frost-road", "tennyson-strive", "emerson-trust", "dickinson-hope", "bronte-bird"]
+    }
+  ]
+}
